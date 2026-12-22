@@ -1,0 +1,34 @@
+name: Commit heatmap
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # every day at 02:00 UTC
+  workflow_dispatch: # allow manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate heatmap
+        env:
+          # Use a personal access token (secret HEATMAP_TOKEN) to include private
+          # repo commits; otherwise the built-in token counts public commits only.
+          GITHUB_TOKEN: ${{ secrets.HEATMAP_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/commit_heatmap.py --user "${{ github.repository_owner }}"
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/commit-heatmap-*.svg
+          git diff --cached --quiet || git commit -m "Update commit heatmap"
+          git push
