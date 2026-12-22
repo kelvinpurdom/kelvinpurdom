@@ -1,10 +1,11 @@
 ![Kelvin Purdom: Data Science Teacher and Data Analyst](https://user-images.githubusercontent.com/96483815/180755688-3630c207-0774-42fe-90e5-531baaf92879.jpg)
 
-## Helllllloooooo 👋
 
-- 🔭 Data Science Teacher and freelance Data Analyst
-- 🧠 I build and deploy machine learning apps, from notebook to production API
-- 💬 Ask me about Python, pandas, ML pipelines, or teaching data science
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=League+Spartan&weight=800&size=32&duration=2500&pause=800&color=000000&background=ACDFBE&center=true&vCenter=true&width=600&height=60&lines=Data+Science+Teacher;Cloud+Computing+Teacher;Freelance+Data+Analyst;Building+and+deploying+ML+apps;Loves+Cheese!!!!!" alt="Data Science Teacher, Freelance Data Analyst, Building and deploying ML apps" />
+</p>
+
+
 
 ### 📊 Data science & ML
 
