@@ -27,6 +27,10 @@
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
 
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/commit-heatmap-dark.svg">
+  <img alt="Commits per day" src="assets/commit-heatmap-light.svg">
+</picture>
 
 
 <!--
