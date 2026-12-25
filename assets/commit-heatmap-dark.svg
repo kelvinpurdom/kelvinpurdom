@@ -4,7 +4,7 @@
 <text x="40" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">69</tspan> commits</text>
 <text x="143" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">19</tspan> active days</text>
 <text x="276" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">15</tspan> best day</text>
-<text x="386" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">4</tspan> current streak</text>
+<text x="386" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">0</tspan> current streak</text>
 <text x="534" y="54" font-size="12" fill="#8d96a0"><tspan font-weight="600" fill="#e6edf3">4</tspan> longest streak</text>
 <text x="94" y="88" font-size="10" fill="#8d96a0">Jul</text>
 <text x="202" y="88" font-size="10" fill="#8d96a0">Aug</text>
@@ -202,6 +202,7 @@
 <rect x="742" y="150" width="24" height="24" rx="4" fill="#acdfbe"><title>11 commits on Tue 22 Dec 2026</title></rect>
 <rect x="742" y="177" width="24" height="24" rx="4" fill="#357a52"><title>1 commit on Wed 23 Dec 2026</title></rect>
 <rect x="742" y="204" width="24" height="24" rx="4" fill="#161b22"><title>0 commits on Thu 24 Dec 2026</title></rect>
+<rect x="742" y="231" width="24" height="24" rx="4" fill="#161b22"><title>0 commits on Fri 25 Dec 2026</title></rect>
 <text x="672" y="312" font-size="10" text-anchor="end" fill="#8d96a0">Less</text>
 <rect x="678" y="303" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="692" y="303" width="11" height="11" rx="2" fill="#1f4a31"/>
@@ -209,5 +210,5 @@
 <rect x="720" y="303" width="11" height="11" rx="2" fill="#6fb88a"/>
 <rect x="734" y="303" width="11" height="11" rx="2" fill="#acdfbe"/>
 <text x="751" y="312" font-size="10" fill="#8d96a0">More</text>
-<text x="40" y="312" font-size="10" fill="#8d96a0">Busiest day: 02 Dec 2026 &#183; updated 24 Dec 2026</text>
+<text x="40" y="312" font-size="10" fill="#8d96a0">Busiest day: 02 Dec 2026 &#183; updated 25 Dec 2026</text>
 </svg>
