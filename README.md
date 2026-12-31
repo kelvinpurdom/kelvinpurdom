@@ -1,4 +1,4 @@
-![Kelvin Purdom: Data Science Teacher and Data Analyst](https://user-images.githubusercontent.com/96483815/180755688-3630c207-0774-42fe-90e5-531baaf92879.jpg)
+![Hello.... Welcome to Kelvins Github. Kelvin Purdom: Data Science Teacher and Data Analyst](assets/header.svg)
 
 
 <p align="center">
