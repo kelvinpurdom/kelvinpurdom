@@ -16,21 +16,21 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Microsoft Excel](assets/icons/excel-badge.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS](assets/icons/aws-badge.svg)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 ### 🛠️ Engineering & deployment
 
 <table>
   <tr>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/python-icon.svg" width="48" height="48" /><br>Python</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/django-icon.svg" width="48" height="48" /><br>Django</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/github-icon.svg" width="48" height="48" /><br>GitHub</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="48" height="48" /><br>REST API</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/docker-icon.svg" width="48" height="48" /><br>Docker</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" /><br>Python</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" /><br>Django</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" /><br>GitHub</td>
+    <td align="center" width="96"><img src="assets/icons/rest-api.svg" width="48" height="48" /><br>REST API</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" /><br>Docker</td>
   </tr>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" /><br>Git</td>
@@ -44,7 +44,7 @@
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" /><br>RabbitMQ</td>
     <td align="center" width="96"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Celery_logo.png" width="48" height="48" /><br>Celery</td>
     <td align="center" width="96"><img src="https://bruhin.software/img/logos/pytest.svg" width="48" height="48" /><br>Pytest</td>
-    <td align="center" width="96"><img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="48" height="48" /><br>Nginx</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" /><br>Nginx</td>
   </tr>
 </table>
 
