@@ -1,4 +1,4 @@
-name: Commit heatmap
+name: Commit chart
 
 on:
   schedule:
@@ -18,17 +18,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate heatmap
+      - name: Generate chart
         env:
           # Use a personal access token (secret HEATMAP_TOKEN) to include private
           # repo commits; otherwise the built-in token counts public commits only.
           GITHUB_TOKEN: ${{ secrets.HEATMAP_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python scripts/commit_heatmap.py --user "${{ github.repository_owner }}"
+        run: python scripts/commit_chart.py --user "${{ github.repository_owner }}"
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/commit-heatmap-*.svg
-          git diff --cached --quiet || git commit -m "Update commit heatmap"
+          git add assets/commit-chart.svg
+          git diff --cached --quiet || git commit -m "Update commit chart"
           git push
