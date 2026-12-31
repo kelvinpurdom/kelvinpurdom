@@ -7,46 +7,42 @@
 
 
 
-### 📊 Data science & ML
+### 🧠 Data Science
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft Excel](assets/icons/excel-badge.svg)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](assets/icons/aws-badge.svg)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](assets/badges/python.svg)
+![NumPy](assets/badges/numpy.svg)
+![Pandas](assets/badges/pandas.svg)
+![Jupyter](assets/badges/jupyter.svg)
+![scikit-learn](assets/badges/scikit-learn.svg)
+![TensorFlow](assets/badges/tensorflow.svg)
+![Keras](assets/badges/keras.svg)
+![Hugging Face](assets/badges/hugging-face.svg)
+![MLflow](assets/badges/mlflow.svg)
+![Streamlit](assets/badges/streamlit.svg)
+![JavaScript](assets/badges/javascript.svg)
+![VS Code](assets/badges/vs-code.svg)
 
-### 🛠️ Engineering & deployment
+### ☁️ Cloud Computing
 
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" /><br>Python</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=django" width="48" height="48" /><br>Django</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" /><br>GitHub</td>
-    <td align="center" width="96"><img src="assets/icons/rest-api.svg" width="48" height="48" /><br>REST API</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" /><br>Docker</td>
-  </tr>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" /><br>Git</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" /><br>GitLab</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" /><br>PostgreSQL</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" /><br>Redis</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman" width="48" height="48" /><br>Postman</td>
-  </tr>
-  <tr>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" /><br>Linux</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=rabbitmq" width="48" height="48" /><br>RabbitMQ</td>
-    <td align="center" width="96"><img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Celery_logo.png" width="48" height="48" /><br>Celery</td>
-    <td align="center" width="96"><img src="https://bruhin.software/img/logos/pytest.svg" width="48" height="48" /><br>Pytest</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" /><br>Nginx</td>
-  </tr>
-</table>
+![AWS](assets/badges/aws.svg)
+![EC2](assets/badges/ec2.svg)
+![RDS](assets/badges/rds.svg)
+![Google Cloud](assets/badges/google-cloud.svg)
+![Docker](assets/badges/docker.svg)
+![Linux](assets/badges/linux.svg)
+![Bash](assets/badges/bash.svg)
+![REST API](assets/badges/rest-api.svg)
+![GitHub](assets/badges/github.svg)
+
+### 📊 Data Analysis
+
+![Tableau](assets/badges/tableau.svg)
+![Data Studio](assets/badges/data-studio.svg)
+![BigQuery](assets/badges/bigquery.svg)
+![MySQL](assets/badges/mysql.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Matplotlib](assets/badges/matplotlib.svg)
+![Seaborn](assets/badges/seaborn.svg)
 
 ### 📈 Recent activity
 
