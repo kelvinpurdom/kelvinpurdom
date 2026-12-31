@@ -1,11 +1,21 @@
-![Hello.... Welcome to Kelvins Github. Kelvin Purdom: Data Science Teacher and Data Analyst](assets/header.svg)
-
+![Hello.... Welcome to Kelvin's GitHub. Kelvin Purdom: Data Science Teacher and Data Analyst](assets/header.svg)
 
 <p align="center">
   <img src="assets/typing-banner.svg" alt="Data Science Teacher, Cloud Computing Teacher, Freelance Data Analyst, Building and deploying ML apps" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kelvinpurdom/"><img src="assets/links/linkedin.svg" alt="Connect with me on LinkedIn" /></a>
+  <a href="mailto:kelvin.purdom@gmail.com"><img src="assets/links/email.svg" alt="Email me" /></a>
+</p>
 
+<h3 align="center"><img src="assets/titles/featured-projects.svg" alt="Featured Projects" /></h3>
+
+<p align="center">
+  <a href="https://github.com/kelvinpurdom/MushroomPrediction"><img src="assets/projects/mushroom.svg" alt="Mushroom Predictor: A Streamlit app that predicts whether a mushroom is poisonous, using a Random Forest model." /></a>
+  <a href="https://github.com/kelvinpurdom/PinkFloydLyricGenerator"><img src="assets/projects/pink-floyd.svg" alt="Pink Floyd Lyrics: A neural network trained on Pink Floyd songs that writes new lyrics from a few starting words." /></a>
+  <a href="https://github.com/kelvinpurdom/HelsinkiCityBikes"><img src="assets/projects/helsinki-bikes.svg" alt="Helsinki City Bikes: How a city cycles: ride times, busiest stations and the effect of temperature on trips." /></a>
+</p>
 
 <h3 align="center"><img src="assets/titles/data-science.svg" alt="Data Science" /></h3>
 
