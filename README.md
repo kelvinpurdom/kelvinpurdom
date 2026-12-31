@@ -12,9 +12,9 @@
 <h3 align="center"><img src="assets/titles/featured-projects.svg" alt="Featured Projects" /></h3>
 
 <p align="center">
-  <a href="https://github.com/kelvinpurdom/MushroomPrediction"><img src="assets/projects/mushroom.svg" alt="Mushroom Predictor: A Streamlit app that predicts whether a mushroom is poisonous, using a Random Forest model." /></a>
-  <a href="https://github.com/kelvinpurdom/PinkFloydLyricGenerator"><img src="assets/projects/pink-floyd.svg" alt="Pink Floyd Lyrics: A neural network trained on Pink Floyd songs that writes new lyrics from a few starting words." /></a>
-  <a href="https://github.com/kelvinpurdom/HelsinkiCityBikes"><img src="assets/projects/helsinki-bikes.svg" alt="Helsinki City Bikes: How a city cycles: ride times, busiest stations and the effect of temperature on trips." /></a>
+  <a href="https://github.com/kelvinpurdom/MushroomPrediction"><img src="assets/projects/mushroom.svg" width="28%" alt="Mushroom Predictor: A Streamlit app that predicts whether a mushroom is poisonous, using a Random Forest model." /></a>
+  <a href="https://github.com/kelvinpurdom/PinkFloydLyricGenerator"><img src="assets/projects/pink-floyd.svg" width="28%" alt="Pink Floyd Lyrics: A neural network trained on Pink Floyd songs that writes new lyrics from a few starting words." /></a>
+  <a href="https://github.com/kelvinpurdom/HelsinkiCityBikes"><img src="assets/projects/helsinki-bikes.svg" width="28%" alt="Helsinki City Bikes: How a city cycles: ride times, busiest stations and the effect of temperature on trips." /></a>
 </p>
 
 <h3 align="center"><img src="assets/titles/data-science.svg" alt="Data Science" /></h3>
