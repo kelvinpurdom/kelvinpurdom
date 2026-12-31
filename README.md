@@ -2,49 +2,55 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=League+Spartan&weight=800&size=32&duration=2500&pause=800&color=000000&background=ACDFBE&center=true&vCenter=true&width=600&height=60&lines=Data+Science+Teacher;Cloud+Computing+Teacher;Freelance+Data+Analyst;Building+and+deploying+ML+apps;Loves+Cheese!!!!!" alt="Data Science Teacher, Freelance Data Analyst, Building and deploying ML apps" />
+  <img src="assets/typing-banner.svg" alt="Data Science Teacher, Cloud Computing Teacher, Freelance Data Analyst, Building and deploying ML apps" />
 </p>
 
 
 
-### 🧠 Data Science
+<h3 align="center"><img src="assets/titles/data-science.svg" alt="Data Science" /></h3>
 
-![Python](assets/badges/python.svg)
-![NumPy](assets/badges/numpy.svg)
-![Pandas](assets/badges/pandas.svg)
-![Jupyter](assets/badges/jupyter.svg)
-![scikit-learn](assets/badges/scikit-learn.svg)
-![TensorFlow](assets/badges/tensorflow.svg)
-![Keras](assets/badges/keras.svg)
-![Hugging Face](assets/badges/hugging-face.svg)
-![MLflow](assets/badges/mlflow.svg)
-![Streamlit](assets/badges/streamlit.svg)
-![JavaScript](assets/badges/javascript.svg)
-![VS Code](assets/badges/vs-code.svg)
+<p align="center">
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/numpy.svg" alt="NumPy" />
+  <img src="assets/badges/pandas.svg" alt="Pandas" />
+  <img src="assets/badges/jupyter.svg" alt="Jupyter" />
+  <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" />
+  <img src="assets/badges/tensorflow.svg" alt="TensorFlow" />
+  <img src="assets/badges/keras.svg" alt="Keras" />
+  <img src="assets/badges/hugging-face.svg" alt="Hugging Face" />
+  <img src="assets/badges/mlflow.svg" alt="MLflow" />
+  <img src="assets/badges/streamlit.svg" alt="Streamlit" />
+  <img src="assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/badges/vs-code.svg" alt="VS Code" />
+</p>
 
-### ☁️ Cloud Computing
+<h3 align="center"><img src="assets/titles/cloud-computing.svg" alt="Cloud Computing" /></h3>
 
-![AWS](assets/badges/aws.svg)
-![EC2](assets/badges/ec2.svg)
-![RDS](assets/badges/rds.svg)
-![Google Cloud](assets/badges/google-cloud.svg)
-![Docker](assets/badges/docker.svg)
-![Linux](assets/badges/linux.svg)
-![Bash](assets/badges/bash.svg)
-![REST API](assets/badges/rest-api.svg)
-![GitHub](assets/badges/github.svg)
+<p align="center">
+  <img src="assets/badges/aws.svg" alt="AWS" />
+  <img src="assets/badges/ec2.svg" alt="EC2" />
+  <img src="assets/badges/rds.svg" alt="RDS" />
+  <img src="assets/badges/google-cloud.svg" alt="Google Cloud" />
+  <img src="assets/badges/docker.svg" alt="Docker" />
+  <img src="assets/badges/linux.svg" alt="Linux" />
+  <img src="assets/badges/bash.svg" alt="Bash" />
+  <img src="assets/badges/rest-api.svg" alt="REST API" />
+  <img src="assets/badges/github.svg" alt="GitHub" />
+</p>
 
-### 📊 Data Analysis
+<h3 align="center"><img src="assets/titles/data-analysis.svg" alt="Data Analysis" /></h3>
 
-![Tableau](assets/badges/tableau.svg)
-![Data Studio](assets/badges/data-studio.svg)
-![BigQuery](assets/badges/bigquery.svg)
-![MySQL](assets/badges/mysql.svg)
-![PostgreSQL](assets/badges/postgresql.svg)
-![Matplotlib](assets/badges/matplotlib.svg)
-![Seaborn](assets/badges/seaborn.svg)
+<p align="center">
+  <img src="assets/badges/tableau.svg" alt="Tableau" />
+  <img src="assets/badges/data-studio.svg" alt="Data Studio" />
+  <img src="assets/badges/bigquery.svg" alt="BigQuery" />
+  <img src="assets/badges/mysql.svg" alt="MySQL" />
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="assets/badges/matplotlib.svg" alt="Matplotlib" />
+  <img src="assets/badges/seaborn.svg" alt="Seaborn" />
+</p>
 
-### 📈 Recent activity
+<h3 align="center"><img src="assets/titles/recent-activity.svg" alt="Recent Activity" /></h3>
 
 <p align="center">
   <picture>
@@ -54,5 +60,5 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kelvinpurdom&color=orange" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=kelvinpurdom&color=2C6E49" alt="Profile views" />
 </p>
