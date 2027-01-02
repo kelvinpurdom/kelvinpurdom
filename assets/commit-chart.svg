@@ -41,10 +41,10 @@ text{font-family:LS,'League Spartan',Verdana,sans-serif;font-weight:600}
 <text x="62" y="197.0" font-size="20" text-anchor="end" fill="#B7CFBF">20</text>
 <path d="M84 120.0H1130" stroke="#ACDFBE" stroke-opacity=".16" stroke-width="1.5"/>
 <text x="62" y="127.0" font-size="20" text-anchor="end" fill="#B7CFBF">30</text>
-<text x="179.1" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">23 Oct</text>
-<text x="369.3" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">6 Nov</text>
-<text x="559.5" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">20 Nov</text>
-<text x="749.6" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">4 Dec</text>
-<text x="939.8" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">18 Dec</text>
-<text x="1130.0" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">1 Jan</text>
+<text x="179.1" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">24 Oct</text>
+<text x="369.3" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">7 Nov</text>
+<text x="559.5" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">21 Nov</text>
+<text x="749.6" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">5 Dec</text>
+<text x="939.8" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">19 Dec</text>
+<text x="1130.0" y="368" font-size="20" text-anchor="middle" fill="#B7CFBF">2 Jan</text>
 </svg>
